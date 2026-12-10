@@ -6,6 +6,6 @@
     <title>Home</title>
 </head>
 <body>
-    <p>Hello World</p>
+    <p><a href="/jeu">Start Game</a></p>
 </body>
 </html>
