@@ -1,0 +1,38 @@
+id, nom, type, geom, zoom, icon, code_link, clé, code
+
+récupérable:
+id, nom, type, geom, zoom, icon
+
+code:
+id, nom, type, geom, zoom, icon, code_link
+
+blocké:
+id, nom, type, geom, zoom, icon_block, icon, clé(objet récupérable), récupérable(bool)
+
+codé:
+id, nom, type, geom, zoom, icon_block, icon, code, récupérable(bool)
+
+
+scénario:
+		nb_objet_tot: 12
+		nb_objet_récuperable: 3 (+3 potentiellement)
+		nb_objet_code: 2(3 potentiellement)
+		nb_objet_blocké: 2
+		nb_objet_codé: 2
+- Louvre(coord déja rentrer a donnée):1 objet ticket ou billet pour restaurant Perle Noire(titre d'un des romans)(objet a voir recuperable ou code)
+- Perle Noire(48.8736346, 2.3209523):3 objets chapeau(objet récupérable adresse chapelier(imaginaire) a Rouen en face 
+		de la basilique notre dame de bonsecours sur l'ancienne chausse jules cesar)+telephone(objet codé récupérable)
+		(zoom plus profond(à définir) clé(objet récupérable déverouiller un coffre)
+- chapelerie(nom pour indice avec code cesar)(49.4239, 1.1242):1 objet carte de visite(Raoul d'Andresy)(objet code pour 
+		déverouiller objet telephone inventaire 4 chiffre)=> message "clé oublier au restaurant" +(soit coordonnee a rentré 
+		soit code cesar pour 8 rue crevaux Paris)(peux rajouter un pop up quand message reçut apres avoir trouver un objet?)
+- 8 rue crevaux(QG Lupin)(48.87105, 2.28122):2 objets coffre(objet blocké clé(clé)=> carnet de voyage(objet récupérable: 
+		donne indice sur 2 autres positions, -chateau dans ville de naissance=chateau d'aubrumesnil(trouver par code carte 
+		de visite);- forteresse en ruine(refuge)(de crozant completer plus tard par autre indice)) 
+- chateau d'ambrumesnil(49.85819, 0.99492):2 objets coffre fort(objet blocké post-it "ne pas le poser dans les cafés a 
+		garder sur la tête"(chapeau)=> note (objet code " les ruines de la forteresse entres Chateauroux et Limoges 
+		le long de la Creuse à la frontiere de l'Indre" => forteresse de crozant partie des détails partager avec 
+		le carnet a voir => pour ouvrir la cache ))
+- forteresse de crozant(46.39417, 1.61667): une cache en dessous des ruines verouiller par un cadenas(objet codé a décoder
+		à l'aide de la note => parchemin codé de "la Demoiselle d'Etretat" a voir si gentil ou non(objet code ou récupérable?)
+- aiguille étretat(creuse)(49.70706, 0.19264):dénouement soit message(objet code) soit objet récuperable pour fin du jeu à voir
