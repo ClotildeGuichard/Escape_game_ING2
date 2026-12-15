@@ -1,0 +1,13 @@
+id_obj,recuperable,geom,zoom
+2,true,SRID=2154;POINT(),17
+3,true,SRID=2154;POINT(),17
+4,true,SRID=2154;POINT(),17
+6,true,SRID=2154;POINT(),19
+7,false,SRID=2154;POINT(),17
+8,false,SRID=2154;POINT(),17
+9,true,SRID=2154;POINT(),17
+10,false,true,SRID=2154;POINT(),17
+11,false,SRID=2154;POINT(),17
+12,false,SRID=2154;POINT(),17
+13,true,SRID=2154;POINT(),17
+14,true,SRID=2154;POINT(),17

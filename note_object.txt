@@ -1,4 +1,9 @@
-id, nom, type, geom, zoom, icon, code_link, clé, code
+id, nom, type, geom, zoom, icon, recuperable, link_pop-up, (icon-block, code, clé)
+
+id, nom, utilisation, récupération, icon
+
+
+table unique+ 2 table pour codé et blocké avec id et propriété sup
 
 récupérable:
 id, nom, type, geom, zoom, icon

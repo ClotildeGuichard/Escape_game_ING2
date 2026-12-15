@@ -1,0 +1,4 @@
+copy public.objets(nom, depart, icon, popup_link) FROM 'D:/thalia-web/Escape_game_ING2/objets.csv' WITH (FORMAT csv, HEADER true, DELIMITER ',', ENCODING 'UTF8');
+copy public.localisation(id_obj, recuperable, geom, zoom) FROM 'D:/thalia-web/Escape_game_ING2/localisation.csv' WITH (FORMAT csv, HEADER true, DELIMITER ',', ENCODING 'UTF8');
+copy public.code(id_conteneur, code, id_contenu) FROM 'D:/thalia-web/Escape_game_ING2/code.csv' WITH (FORMAT csv, HEADER true, DELIMITER ',', ENCODING 'UTF8');
+copy public.cle(id_conteneur, id_cle, id_contenu) FROM 'D:/thalia-web/Escape_game_ING2/cle.csv' WITH (FORMAT csv, HEADER true, DELIMITER ',', ENCODING 'UTF8');

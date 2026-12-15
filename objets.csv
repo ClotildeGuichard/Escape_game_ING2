@@ -1,0 +1,15 @@
+nom,depart,icon,popup_link
+Notice,true,notice,notice
+Ticket Perle Noire,false,ticket,ticket
+Haut-de-forme,false,chapeau,chapeau
+Telephone,false,telephone_verouiller,telephone_verouiller
+Telephone_ouvert,false,telephone_deverouiller,telephone_deverouiller
+Cle,false,cle,cle
+Carte de visite,false,carte_visite,carte_visite
+Coffre QG Lupin,false,coffre_ferme,coffre_ferme
+Carnet de voyage,false,carnet,carnet
+Coffre-fort Ambrumesnil,false,coffre_fort_ferme,coffre_fort_ferme
+Note,false,note,note
+Cache sous les ruine,false,cadenas,cadenas
+Parchemin Demoiselle d'Etretat,false,parchemin,parchemin
+Denouement,false,tresor,tresor
